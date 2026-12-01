@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>단풍바람 15기 코디대회 결과</title>
+<meta name="description" content="단풍바람 15기 코디대회 부문별 득표 현황, 수상작과 전체 참가작">
+<meta property="og:title" content="단풍바람 15기 코디대회 결과">
+<meta property="og:description" content="가천대 · 신창섭 · 개이쁘덩 · 안이쁘덩 부문 수상작과 전체 참가작">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F3F2FF">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="fonts/maple-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/pretendard-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Maple";src:url(fonts/maple-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"PretendardSub";src:url(fonts/pretendard-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"PretendardSub";src:url(fonts/pretendard-600.woff2) format("woff2");font-weight:600;font-display:swap}
+html{-webkit-text-size-adjust:100%} body{margin:0} img{max-width:100%} :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+/* Layout: lavender ground, white rounded cards like the award cards; per-category chart + full entry grid */
+:root{
+  --bg:#F3F2FF; --surface:#FFFFFF; --surface-2:#F6F5FF; --line:#E3E1FA;
+  --ink:#2E2A6B; --body:#4A4870; --muted:#6B6990; --accent:#5A60D6; --accent-l:#E6E8FF;
+  --gold:#F5C02E; --gold-t:#6B4E00; --gold-l:#FFF3CC;
+  --silver:#C5CCDA; --silver-t:#3B4356; --silver-l:#EEF0F5;
+  --bronze:#E2A574; --bronze-t:#6E3B12; --bronze-l:#FBE7D8;
+  --plain:#E6E4F5; --plain-t:#55537A;
+  --g-l:#DCE6FF; --g-d:#2F4FA8; --s-l:#D5F2E3; --s-d:#1F7A4D; --p-l:#FFF0BF; --p-d:#8A6200; --u-l:#FFDDE8; --u-d:#B23A64;
+  --shadow:0 6px 24px rgba(90,96,214,.12);
+  --f-display:"Maple","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  --f-body:"PretendardSub","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#15142A; --surface:#211F3D; --surface-2:#2A2850; --line:#36345E;
+  --ink:#EEEDFF; --body:#CFCDF0; --muted:#A3A1CC; --accent:#A3A8FF; --accent-l:#2F2E5C;
+  --gold-l:#4A3C10; --gold-t:#FFE08A; --silver-l:#33384A; --silver-t:#DDE2EE; --bronze-l:#4A3020; --bronze-t:#F6C9A5;
+  --plain:#34325C; --plain-t:#C3C1E6;
+  --g-l:#26335E; --g-d:#A9C0FF; --s-l:#1E3D30; --s-d:#8FDDB4; --p-l:#463A12; --p-d:#F3D272; --u-l:#4A2234; --u-d:#FF9FC0;
+  --shadow:0 6px 24px rgba(0,0,0,.35); color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#15142A; --surface:#211F3D; --surface-2:#2A2850; --line:#36345E;
+  --ink:#EEEDFF; --body:#CFCDF0; --muted:#A3A1CC; --accent:#A3A8FF; --accent-l:#2F2E5C;
+  --gold-l:#4A3C10; --gold-t:#FFE08A; --silver-l:#33384A; --silver-t:#DDE2EE; --bronze-l:#4A3020; --bronze-t:#F6C9A5;
+  --plain:#34325C; --plain-t:#C3C1E6;
+  --g-l:#26335E; --g-d:#A9C0FF; --s-l:#1E3D30; --s-d:#8FDDB4; --p-l:#463A12; --p-d:#F3D272; --u-l:#4A2234; --u-d:#FF9FC0;
+  --shadow:0 6px 24px rgba(0,0,0,.35); color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--body);font-family:var(--f-body);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{color:var(--ink);margin:0;text-wrap:balance}
+.cat-g{--c-l:var(--g-l);--c-d:var(--g-d)} .cat-s{--c-l:var(--s-l);--c-d:var(--s-d)} .cat-p{--c-l:var(--p-l);--c-d:var(--p-d)} .cat-u{--c-l:var(--u-l);--c-d:var(--u-d)}
+
+/* hero */
+.hero{padding-block:48px 8px}
+.hero-in{display:flex;align-items:center;gap:24px}
+.logo{width:88px;height:auto;flex-shrink:0}
+.eyebrow{margin:0;font-weight:600;color:var(--accent);letter-spacing:.04em}
+h1{font-family:var(--f-display);font-size:clamp(40px,7vw,64px);line-height:1.1;margin-top:2px}
+.lede{margin:8px 0 0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 0}
+.stats div{background:var(--surface);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow)}
+.stats dt{font-size:13px;font-weight:600;color:var(--muted)}
+.stats dd{margin:2px 0 0;font-family:var(--f-display);font-size:34px;color:var(--ink);font-variant-numeric:tabular-nums}
+.stats small{font-size:16px;margin-left:2px;color:var(--muted)}
+
+/* category nav */
+.catnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);margin-top:20px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.catnav-in{display:flex;gap:8px;padding-block:12px;overflow-x:auto}
+.catnav a{flex-shrink:0;text-decoration:none;font-weight:600;padding:8px 16px;border-radius:99px;background:var(--c-l);color:var(--c-d)}
+.catnav a:focus-visible,.champ:focus-visible,.shot:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.section-title{font-family:var(--f-display);font-size:26px;margin:28px 0 14px}
+/* champions */
+.champs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.champ{display:flex;flex-direction:column;text-decoration:none;background:var(--surface);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:2px solid var(--gold)}
+.champ-img{aspect-ratio:5/4;background:var(--c-l);display:block;overflow:hidden}
+.champ-img img{width:100%;height:100%;object-fit:cover;display:block}
+.champ-txt{display:flex;flex-direction:column;gap:2px;padding:12px 14px 14px}
+.champ-cat{font-size:13px;font-weight:600;color:var(--c-d)}
+.champ-txt b{font-family:var(--f-display);font-size:22px;color:var(--ink);font-weight:700}
+.champ-txt span:last-child{color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+
+/* category section */
+.cat{margin-top:56px;scroll-margin-top:70px}
+.cat-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:16px}
+.type{font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px;background:var(--c-l);color:var(--c-d);align-self:center}
+.cat-head h2{font-family:var(--f-display);font-size:clamp(28px,4.5vw,38px)}
+.cat-name{color:var(--c-d)}
+.cat-meta{margin:0;color:var(--muted);font-size:14px;width:100%}
+.cat-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.panel{background:var(--surface);border-radius:20px;padding:18px 20px;box-shadow:var(--shadow)}
+.panel-title{font-size:15px;font-weight:600;color:var(--muted);margin-bottom:10px}
+
+/* bars */
+.bars{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.bar-row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;grid-template-areas:"rank label num" "rank track track";column-gap:12px;row-gap:6px;align-items:center}
+.bar-rank{grid-area:rank;font-family:var(--f-display);font-size:15px;color:var(--plain-t);text-align:center;background:var(--plain);border-radius:12px;padding:8px 4px;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.bar-label{grid-area:label;min-width:0;display:flex;gap:8px;align-items:baseline}
+.bar-label b{color:var(--ink);flex-shrink:0}
+.bar-label span{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-num{grid-area:num;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.bar-num small{color:var(--muted);font-weight:400;margin-left:4px}
+.bar-track{grid-area:track;height:12px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.bar-fill{display:block;height:100%;border-radius:99px;background:var(--plain-t);opacity:.45}
+.bar-row.gold .bar-rank{background:var(--gold-l);color:var(--gold-t)} .bar-row.gold .bar-fill{background:var(--gold);opacity:1}
+.bar-row.silver .bar-rank{background:var(--silver-l);color:var(--silver-t)} .bar-row.silver .bar-fill{background:var(--silver);opacity:1}
+.bar-row.bronze .bar-rank{background:var(--bronze-l);color:var(--bronze-t)} .bar-row.bronze .bar-fill{background:var(--bronze);opacity:1}
+
+/* entries */
+.entries{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px}
+.entry{background:var(--surface);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:2px solid transparent}
+.entry.gold{border-color:var(--gold)}
+.shot{position:relative;display:block;width:100%;aspect-ratio:5/4;padding:0;border:0;background:var(--c-l);overflow:hidden;cursor:zoom-in}
+.shot .blur{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(14px) brightness(.92);transform:scale(1.2)}
+.shot .main{position:relative;width:100%;height:100%;display:block}
+.main.cover{object-fit:cover;object-position:center 60%} .main.contain{object-fit:contain}
+.px{image-rendering:pixelated}
+.entry.wide{grid-column:1/-1}
+.shot.shot-wide{aspect-ratio:950/266}
+.shot.shot-wide .blur{display:none}
+.shot.shot-wide .main{object-fit:cover}
+.entry.wide .name{font-size:28px}
+.entry-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.entry-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rank{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-size:14px;padding:4px 10px 4px 4px;border-radius:99px;background:var(--plain);color:var(--plain-t)}
+.rank.plain{padding:4px 10px}
+.rank b{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;color:#fff}
+.rank.gold{background:var(--gold-l);color:var(--gold-t)} .rank.gold b{background:var(--gold);color:#6B4E00}
+.rank.silver{background:var(--silver-l);color:var(--silver-t)} .rank.silver b{background:var(--silver);color:#3B4356}
+.rank.bronze{background:var(--bronze-l);color:var(--bronze-t)} .rank.bronze b{background:var(--bronze);color:#6E3B12}
+.votes{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.name{font-family:var(--f-display);font-size:22px;margin-top:2px}
+.title{margin:0;font-weight:600;color:var(--body);overflow-wrap:anywhere}
+.desc{margin:4px 0 0;padding:10px 12px;border-radius:12px;background:var(--surface-2);color:var(--muted);font-size:13.5px;white-space:pre-line;overflow-wrap:anywhere}
+.items{margin-top:4px}
+.items summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--accent);padding:4px 0;list-style:none}
+.items summary::-webkit-details-marker{display:none}
+.items summary::before{content:"+ "} .items[open] summary::before{content:"− "}
+.itemlist{margin:6px 0 0;padding:10px 12px 10px 28px;border-radius:12px;background:var(--surface-2);font-size:13.5px;color:var(--body);display:flex;flex-direction:column;gap:3px}
+.itemlist li{overflow-wrap:anywhere}
+.itemshot{display:block;width:100%;padding:0;border:0;background:var(--surface-2);border-radius:12px;overflow:hidden;cursor:zoom-in;margin-top:6px}
+.itemshot .main{width:100%;height:auto;display:block}
+
+.foot{margin:64px 0 48px;text-align:center;color:var(--muted);font-size:14px}
+
+/* lightbox */
+#lb{border:0;border-radius:20px;padding:16px;background:var(--surface);color:var(--body);max-width:min(92vw,1000px);box-shadow:var(--shadow)}
+#lb::backdrop{background:rgba(20,18,40,.7)}
+#lb img{display:block;max-width:100%;max-height:76vh;margin:0 auto;border-radius:12px}
+#lb p{margin:10px 0 0;text-align:center;font-weight:600;color:var(--ink)}
+.lb-close{position:absolute;top:10px;right:10px;border:0;border-radius:99px;padding:6px 12px;background:var(--accent-l);color:var(--accent);font:inherit;font-weight:600;cursor:pointer}
+#lb form{margin:0}
+
+@media (min-width:900px){
+  .cat-grid{grid-template-columns:340px minmax(0,1fr);align-items:start}
+  .chart-panel{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px)}
+}
+@media (max-width:820px){ .champs{grid-template-columns:repeat(2,minmax(0,1fr))} .stats{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:480px){ .hero-in{gap:14px} .logo{width:64px} .entries{grid-template-columns:minmax(0,1fr)} .bar-row{grid-template-columns:60px minmax(0,1fr) auto} }
+@media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto} }
+html{scroll-behavior:smooth}
+
+/* ---- rank hierarchy ---- */
+.sub-title{font-size:15px;font-weight:600;color:var(--muted);margin:0 0 10px}
+.others-title{margin-top:28px;display:flex;align-items:baseline;gap:8px}
+.others-title span{font-weight:400;font-size:13px}
+.entries-col{min-width:0}
+.shot-wrap{position:relative}
+.medal{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:6px;padding:4px 12px 4px 4px;border-radius:99px;font-family:var(--f-display);font-size:15px;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.medal b{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:18px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+.medal i{font-style:normal}
+.medal.gold{background:#FFF3CC;color:#6B4E00} .medal.gold b{background:#F5C02E;color:#6B4E00}
+.medal.silver{background:#EEF0F5;color:#3B4356} .medal.silver b{background:#C5CCDA;color:#3B4356}
+.medal.bronze{background:#FBE7D8;color:#6E3B12} .medal.bronze b{background:#E2A574;color:#6E3B12}
+.entry.winner .entry-top .rank{display:none}
+.entry.winner .entry-top{justify-content:flex-end}
+.entry.gold{border:3px solid var(--gold);box-shadow:0 10px 30px color-mix(in srgb,var(--gold) 35%,transparent)}
+.entry.silver{border:2px solid var(--silver)}
+.entry.bronze{border:2px solid var(--bronze)}
+.entry.gold .entry-body{background:color-mix(in srgb,var(--gold-l) 55%,var(--surface))}
+.entry.gold .name{font-size:26px}
+.entry.gold .votes{font-family:var(--f-display);font-size:22px;color:var(--gold-t)}
+@media (min-width:700px){ .entries{grid-auto-flow:dense} .entries .entry.gold:not(.wide){grid-column:span 2;grid-row:span 2} .entries .entry.gold:not(.wide) .shot-wrap{flex:1;display:flex} .entries .entry.gold:not(.wide) .shot{aspect-ratio:auto;flex:1;min-height:320px;height:auto} }
+.others{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.entry.other{flex-direction:row;align-items:flex-start;box-shadow:none;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 70%,var(--bg))}
+.shot.thumb{width:120px;flex-shrink:0;aspect-ratio:5/4;border-radius:14px;margin:12px 0 12px 12px}
+.entry.other .entry-body{padding:12px 14px;gap:4px}
+.entry.other .name{font-size:18px}
+.entry.other .title{font-size:14px}
+.entry.other .desc{font-size:13px;padding:8px 10px}
+.entry.other .rank{font-size:13px;padding:3px 10px}
+.bar-row.cut{border-top:1px dashed var(--line);padding-top:12px}
+.bar-row.cut::before{content:"순위 밖";grid-column:1/-1;font-size:12px;color:var(--muted);margin-bottom:2px}
+@media (max-width:480px){ .others{grid-template-columns:minmax(0,1fr)} .shot.thumb{width:96px} }
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <img class="logo" src="img/logo.png" alt="단풍바람 로고" width="120" height="133">
+    <div>
+      <p class="eyebrow">단풍바람 15기 코디대회</p>
+      <h1>결과 발표</h1>
+      <p class="lede">투표 기간 2026. 11. 23. – 11. 29. · 2026. 11. 30. 집계 기준</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <dl class="stats">
+      <div><dt>참가작</dt><dd>19</dd></div>
+      <div><dt>참가자</dt><dd>15<small>명</small></dd></div>
+      <div><dt>투표 응답</dt><dd>40</dd></div>
+      <div><dt>총 득표</dt><dd>212<small>표</small></dd></div>
+    </dl>
+  </div>
+</header>
+<nav class="catnav" aria-label="부문 바로가기"><div class="wrap catnav-in">
+  <a href="#gachon" class="cat-g">가천대</a><a href="#shin" class="cat-s">신창섭</a><a href="#pretty" class="cat-p">개이쁘덩</a><a href="#ugly" class="cat-u">안이쁘덩</a>
+</div></nav>
+<main class="wrap">
+  <section class="champs-wrap" aria-labelledby="champs-h">
+    <h2 id="champs-h" class="section-title">부문별 1등</h2>
+    <div class="champs"><a class="champ cat-g" href="#gachon">
+  <span class="champ-img"><img src="img/g01.webp" alt="이길여 총장님" class=""></span>
+  <span class="champ-txt"><span class="champ-cat">가천대 · 1등</span><b>양지수</b><span>이길여 총장님</span></span>
+</a><a class="champ cat-s" href="#shin">
+  <span class="champ-img"><img src="img/s01.webp" alt="신 창 섭" class="px"></span>
+  <span class="champ-txt"><span class="champ-cat">신창섭 · 1등</span><b>정준형</b><span>신 창 섭</span></span>
+</a><a class="champ cat-p" href="#pretty">
+  <span class="champ-img"><img src="img/p06.webp" alt="커닝시티의 폭주족 라이더" class=""></span>
+  <span class="champ-txt"><span class="champ-cat">개이쁘덩 · 1등</span><b>변승훈</b><span>커닝시티의 폭주족 라이더</span></span>
+</a><a class="champ cat-u" href="#ugly">
+  <span class="champ-img"><img src="img/u02.webp" alt="자 이제 누가 보스지?" class=""></span>
+  <span class="champ-txt"><span class="champ-cat">안이쁘덩 · 1등</span><b>변승훈</b><span>자 이제 누가 보스지?</span></span>
+</a></div>
+  </section>
+  <section class="cat cat-g" id="gachon">
+  <header class="cat-head">
+    <span class="type">컨셉 코디</span>
+    <h2><span class="cat-name">가천대</span> 부문</h2>
+    <p class="cat-meta">참가 4작품 · 총 53표 · 수상 3작품</p>
+  </header>
+  <div class="cat-grid">
+    <div class="panel chart-panel"><h3 class="panel-title">득표 현황</h3><ol class="bars" aria-label="가천대 부문 득표"><li class="bar-row gold">
+  <span class="bar-rank">1등</span>
+  <span class="bar-label"><b>양지수</b><span>이길여 총장님</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 100.0%"></span></span>
+  <span class="bar-num">35표 <small>66%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">공동 2등</span>
+  <span class="bar-label"><b>강윤진</b><span>이길여 총장님</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 20.0%"></span></span>
+  <span class="bar-num">7표 <small>13%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">공동 2등</span>
+  <span class="bar-label"><b>오성탁</b><span>돌아가는 바람개비, 추억 속 토끼 쿠키</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 20.0%"></span></span>
+  <span class="bar-num">7표 <small>13%</small></span>
+</li><li class="bar-row plain cut">
+  <span class="bar-rank">4위</span>
+  <span class="bar-label"><b>신상규</b><span>가면 벗은 카리아인</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 11.4%"></span></span>
+  <span class="bar-num">4표 <small>8%</small></span>
+</li></ol></div>
+    <div class="entries-col">
+      <h3 class="sub-title">수상작</h3>
+      <div class="entries"><article class="entry gold winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/g01.webp" data-alt="이길여 총장님" aria-label="이길여 총장님 크게 보기"><img class="main cover" src="img/g01.webp" alt="이길여 총장님" width="992" height="840" loading="lazy"></button><span class="medal gold" aria-hidden="true"><b>1</b><i>1등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank gold"><b>1</b>1등</span><span class="votes">35표</span></div>
+    <h3 class="name">양지수</h3>
+    <p class="title">이길여 총장님</p>
+    <p class="desc">총장님 코디를 해보았습니다</p>
+    <details class="items"><summary>착용 아이템 정보</summary><button type="button" class="itemshot" data-full="img/i_g01.webp" data-alt="양지수 착용 아이템 정보" aria-label="양지수 착용 아이템 정보 크게 보기"><img class="main cover" src="img/i_g01.webp" alt="양지수 착용 아이템 정보" width="1080" height="1044" loading="lazy"></button></details>
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/g02.webp" data-alt="이길여 총장님" aria-label="이길여 총장님 크게 보기"><img class="main cover px" src="img/g02.webp" alt="이길여 총장님" width="240" height="244" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>공동 2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>공동 2등</span><span class="votes">7표</span></div>
+    <h3 class="name">강윤진</h3>
+    <p class="title">이길여 총장님</p>
+    <p class="desc">2026년 논술로 돈을 쓸어담을 준비를 하는 총장님입니다</p>
+    <details class="items"><summary>착용 아이템 정보</summary><button type="button" class="itemshot" data-full="img/i_g02.webp" data-alt="강윤진 착용 아이템 정보" aria-label="강윤진 착용 아이템 정보 크게 보기"><img class="blur" src="img/i_g02.webp" alt="" aria-hidden="true"><img class="main contain px" src="img/i_g02.webp" alt="강윤진 착용 아이템 정보" width="410" height="99" loading="lazy"></button></details>
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/g03.webp" data-alt="돌아가는 바람개비, 추억 속 토끼 쿠키" aria-label="돌아가는 바람개비, 추억 속 토끼 쿠키 크게 보기"><img class="blur" src="img/g03.webp" alt="" aria-hidden="true"><img class="main contain px" src="img/g03.webp" alt="돌아가는 바람개비, 추억 속 토끼 쿠키" width="135" height="79" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>공동 2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>공동 2등</span><span class="votes">7표</span></div>
+    <h3 class="name">오성탁</h3>
+    <p class="title">돌아가는 바람개비, 추억 속 토끼 쿠키</p>
+    <p class="desc">가천대의 상징인 바람개비와 현재는 입양된 토끼 쿠키를 함께 담아 풋풋한 새내기의 캠퍼스룩을 표현</p>
+    
+  </div>
+</article></div>
+      <h3 class="sub-title others-title">순위 밖 참가작 <span>1작품</span></h3><div class="others"><article class="entry other">
+  <button type="button" class="shot thumb" data-full="img/g04.webp" data-alt="가면 벗은 카리아인" aria-label="가면 벗은 카리아인 크게 보기"><img class="blur" src="img/g04.webp" alt="" aria-hidden="true"><img class="main contain px" src="img/g04.webp" alt="가면 벗은 카리아인" width="86" height="121" loading="lazy"></button>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank plain">4위</span><span class="votes">4표</span></div>
+    <h3 class="name">신상규</h3>
+    <p class="title">가면 벗은 카리아인</p>
+    <p class="desc">가천대학교에 마법학과가 있었다면, 이런 조교가 반드시 있었을 것. 한껏 눌러 쓴 후드 아래로 비춰지는 무시무시한 얼굴이 특징이며, 전체적으로 어둡고 음울한 분위기를 띄는 것으로 보아 과제가 너무 많은 듯하다.</p>
+    <details class="items"><summary>착용 아이템 정보</summary><ul class="itemlist"><li>카리아인 후드</li><li>카리아인 슈트</li><li>카리아인 망토</li><li>카리아인 장갑</li><li>카리아인 신발</li><li>카리아인 스태프</li><li>화가난다!!! 얼굴</li></ul></details>
+  </div>
+</article></div>
+    </div>
+  </div>
+</section><section class="cat cat-s" id="shin">
+  <header class="cat-head">
+    <span class="type">컨셉 코디</span>
+    <h2><span class="cat-name">신창섭</span> 부문</h2>
+    <p class="cat-meta">참가 4작품 · 총 51표 · 수상 3작품</p>
+  </header>
+  <div class="cat-grid">
+    <div class="panel chart-panel"><h3 class="panel-title">득표 현황</h3><ol class="bars" aria-label="신창섭 부문 득표"><li class="bar-row gold">
+  <span class="bar-rank">1등</span>
+  <span class="bar-label"><b>정준형</b><span>신 창 섭</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 100.0%"></span></span>
+  <span class="bar-num">32표 <small>63%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">2등</span>
+  <span class="bar-label"><b>양지수</b><span>신창섭 코디</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 37.5%"></span></span>
+  <span class="bar-num">12표 <small>24%</small></span>
+</li><li class="bar-row bronze">
+  <span class="bar-rank">3등</span>
+  <span class="bar-label"><b>이서윤</b><span>인장주작은 뭐야</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 21.9%"></span></span>
+  <span class="bar-num">7표 <small>14%</small></span>
+</li><li class="bar-row plain cut">
+  <span class="bar-rank">4위</span>
+  <span class="bar-label"><b>서민성</b><span>신창섭</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 1.5%"></span></span>
+  <span class="bar-num">0표 <small>0%</small></span>
+</li></ol></div>
+    <div class="entries-col">
+      <h3 class="sub-title">수상작</h3>
+      <div class="entries"><article class="entry gold winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/s01.webp" data-alt="신 창 섭" aria-label="신 창 섭 크게 보기"><img class="blur" src="img/s01.webp" alt="" aria-hidden="true"><img class="main contain px" src="img/s01.webp" alt="신 창 섭" width="440" height="293" loading="lazy"></button><span class="medal gold" aria-hidden="true"><b>1</b><i>1등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank gold"><b>1</b>1등</span><span class="votes">32표</span></div>
+    <h3 class="name">정준형</h3>
+    <p class="title">신 창 섭</p>
+    <p class="desc">빛이 나는 신창섭을 표현했습니다.</p>
+    <details class="items"><summary>착용 아이템 정보</summary><ul class="itemlist"><li>검은색 스파이 헤어 (남)</li><li>검은색 흐린 기억 얼굴 (남)</li><li>크림 피부</li><li>동글이 안경</li><li>정열의 내복 상의 (전체 색상 계열, 색조 0 채도 -80 명도 -15)</li><li>정열의 내복 하의 (전체 색상 계열, 색조 0 채도 -80 명도 -15)</li><li>투명 신발</li><li>명품 클래식 시계</li><li>황금빛 기억 (전체 색상 계열, 색조 0 채도 99 명도 99)</li></ul></details>
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/s02.webp" data-alt="신창섭 코디" aria-label="신창섭 코디 크게 보기"><img class="main cover" src="img/s02.webp" alt="신창섭 코디" width="992" height="840" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>2등</span><span class="votes">12표</span></div>
+    <h3 class="name">양지수</h3>
+    <p class="title">신창섭 코디</p>
+    <p class="desc">오늘 패치도 거의 완료가 돼 가는군</p>
+    <details class="items"><summary>착용 아이템 정보</summary><button type="button" class="itemshot" data-full="img/i_s02.webp" data-alt="양지수 착용 아이템 정보" aria-label="양지수 착용 아이템 정보 크게 보기"><img class="main cover" src="img/i_s02.webp" alt="양지수 착용 아이템 정보" width="1080" height="946" loading="lazy"></button></details>
+  </div>
+</article><article class="entry bronze winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/s04.webp" data-alt="인장주작은 뭐야" aria-label="인장주작은 뭐야 크게 보기"><img class="main cover" src="img/s04.webp" alt="인장주작은 뭐야" width="554" height="544" loading="lazy"></button><span class="medal bronze" aria-hidden="true"><b>3</b><i>3등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank bronze"><b>3</b>3등</span><span class="votes">7표</span></div>
+    <h3 class="name">이서윤</h3>
+    <p class="title">인장주작은 뭐야</p>
+    <p class="desc">인장주작녀 아닙니다...</p>
+    
+  </div>
+</article></div>
+      <h3 class="sub-title others-title">순위 밖 참가작 <span>1작품</span></h3><div class="others"><article class="entry other">
+  <button type="button" class="shot thumb" data-full="img/s03.webp" data-alt="신창섭" aria-label="신창섭 크게 보기"><img class="main cover px" src="img/s03.webp" alt="신창섭" width="368" height="333" loading="lazy"></button>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank plain">4위</span><span class="votes">0표</span></div>
+    <h3 class="name">서민성</h3>
+    <p class="title">신창섭</p>
+    <p class="desc">신창섭 코디</p>
+    <details class="items"><summary>착용 아이템 정보</summary><button type="button" class="itemshot" data-full="img/i_s03.webp" data-alt="서민성 착용 아이템 정보" aria-label="서민성 착용 아이템 정보 크게 보기"><img class="blur" src="img/i_s03.webp" alt="" aria-hidden="true"><img class="main contain" src="img/i_s03.webp" alt="서민성 착용 아이템 정보" width="898" height="195" loading="lazy"></button></details>
+  </div>
+</article></div>
+    </div>
+  </div>
+</section><section class="cat cat-p" id="pretty">
+  <header class="cat-head">
+    <span class="type">자유 코디</span>
+    <h2><span class="cat-name">개이쁘덩</span> 부문</h2>
+    <p class="cat-meta">참가 8작품 · 총 60표 · 수상 4작품</p>
+  </header>
+  <div class="cat-grid">
+    <div class="panel chart-panel"><h3 class="panel-title">득표 현황</h3><ol class="bars" aria-label="개이쁘덩 부문 득표"><li class="bar-row gold">
+  <span class="bar-rank">1등</span>
+  <span class="bar-label"><b>변승훈</b><span>커닝시티의 폭주족 라이더</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 100.0%"></span></span>
+  <span class="bar-num">15표 <small>25%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">공동 2등</span>
+  <span class="bar-label"><b>정준형</b><span>나들이왔어요~</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 60.0%"></span></span>
+  <span class="bar-num">9표 <small>15%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">공동 2등</span>
+  <span class="bar-label"><b>기호현</b><span>꽃</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 60.0%"></span></span>
+  <span class="bar-num">9표 <small>15%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">공동 2등</span>
+  <span class="bar-label"><b>강민아</b><span>고도의전략으로안이뿌덩으로내려다가승훈님이무서워서개이뿌덩으로노선돌림</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 60.0%"></span></span>
+  <span class="bar-num">9표 <small>15%</small></span>
+</li><li class="bar-row plain cut">
+  <span class="bar-rank">5위</span>
+  <span class="bar-label"><b>오성탁</b><span>상상으로만 가질 수 있는 코디</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 46.7%"></span></span>
+  <span class="bar-num">7표 <small>12%</small></span>
+</li><li class="bar-row plain">
+  <span class="bar-rank">6위</span>
+  <span class="bar-label"><b>김형규</b><span>라면먹구가~</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 33.3%"></span></span>
+  <span class="bar-num">5표 <small>8%</small></span>
+</li><li class="bar-row plain">
+  <span class="bar-rank">공동 7위</span>
+  <span class="bar-label"><b>강채은</b><span>냥이를 품은 멍이</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 20.0%"></span></span>
+  <span class="bar-num">3표 <small>5%</small></span>
+</li><li class="bar-row plain">
+  <span class="bar-rank">공동 7위</span>
+  <span class="bar-label"><b>이경진</b><span>그 시절 금손어워즈 호영</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 20.0%"></span></span>
+  <span class="bar-num">3표 <small>5%</small></span>
+</li></ol></div>
+    <div class="entries-col">
+      <h3 class="sub-title">수상작</h3>
+      <div class="entries"><article class="entry gold winner wide">
+  <div class="shot-wrap"><button type="button" class="shot shot-wide" data-full="img/p06.webp" data-alt="커닝시티의 폭주족 라이더" aria-label="커닝시티의 폭주족 라이더 크게 보기"><img class="blur" src="img/p06.webp" alt="" aria-hidden="true"><img class="main contain" src="img/p06.webp" alt="커닝시티의 폭주족 라이더" width="950" height="266" loading="lazy"></button><span class="medal gold" aria-hidden="true"><b>1</b><i>1등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank gold"><b>1</b>1등</span><span class="votes">15표</span></div>
+    <h3 class="name">변승훈</h3>
+    <p class="title">커닝시티의 폭주족 라이더</p>
+    <p class="desc">커닝시티를 누비고 다니는 폭주족 라이더를 표현했습니다</p>
+    
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/p01.webp" data-alt="나들이왔어요~" aria-label="나들이왔어요~ 크게 보기"><img class="main cover px" src="img/p01.webp" alt="나들이왔어요~" width="319" height="291" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>공동 2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>공동 2등</span><span class="votes">9표</span></div>
+    <h3 class="name">정준형</h3>
+    <p class="title">나들이왔어요~</p>
+    <p class="desc">이번 바우처 랜덤 세트와 수호날개를 조합하여 만들어봤습니다.
+인간 코스프레한 천사에요</p>
+    <details class="items"><summary>착용 아이템 정보</summary><ul class="itemlist"><li>믹스 조눈 자50:에50</li><li>믹스 어비스 초40:보60</li><li>하이퍼 심플핀</li><li>수호 날개 (전체 색상 계열, 색조 217 채도 0 명도 85)</li><li>발랄 가디건 (여) (전체 색상 계열, 색조 0 채도 65 명도 35)</li><li>투명신발</li></ul></details>
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/p03.webp" data-alt="꽃" aria-label="꽃 크게 보기"><img class="blur" src="img/p03.webp" alt="" aria-hidden="true"><img class="main contain" src="img/p03.webp" alt="꽃" width="1100" height="673" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>공동 2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>공동 2등</span><span class="votes">9표</span></div>
+    <h3 class="name">기호현</h3>
+    <p class="title">꽃</p>
+    <p class="desc">한벌옷을 중심으로 꽃으로 치장했습니다. (닉네임과 깔맞춤 해서 자주하는 코디입니다)</p>
+    <details class="items"><summary>착용 아이템 정보</summary><button type="button" class="itemshot" data-full="img/i_p03.webp" data-alt="기호현 착용 아이템 정보" aria-label="기호현 착용 아이템 정보 크게 보기"><img class="main cover" src="img/i_p03.webp" alt="기호현 착용 아이템 정보" width="1100" height="992" loading="lazy"></button></details>
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/p08.webp" data-alt="고도의전략으로안이뿌덩으로내려다가승훈님이무서워서개이뿌덩으로노선돌림" aria-label="고도의전략으로안이뿌덩으로내려다가승훈님이무서워서개이뿌덩으로노선돌림 크게 보기"><img class="main cover px" src="img/p08.webp" alt="고도의전략으로안이뿌덩으로내려다가승훈님이무서워서개이뿌덩으로노선돌림" width="255" height="222" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>공동 2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>공동 2등</span><span class="votes">9표</span></div>
+    <h3 class="name">강민아</h3>
+    <p class="title">고도의전략으로안이뿌덩으로내려다가승훈님이무서워서개이뿌덩으로노선돌림</p>
+    
+    <details class="items"><summary>착용 아이템 정보</summary><ul class="itemlist"><li>로즈 드림 레이스</li><li>핑크프릴 파자마 상의</li><li>플리츠 스커트 (여)</li><li>포근냥 쿠션</li><li>타고난 품격</li><li>체리베리 니삭스</li><li>믹스 쫑쫑 시아 헤어 (보라 50 : 초록 50)</li><li>믹스 조용한 눈 얼굴 (빨강 50 : 초록 50)</li></ul></details>
+  </div>
+</article></div>
+      <h3 class="sub-title others-title">순위 밖 참가작 <span>4작품</span></h3><div class="others"><article class="entry other">
+  <button type="button" class="shot thumb" data-full="img/p04.webp" data-alt="상상으로만 가질 수 있는 코디" aria-label="상상으로만 가질 수 있는 코디 크게 보기"><img class="blur" src="img/p04.webp" alt="" aria-hidden="true"><img class="main contain" src="img/p04.webp" alt="상상으로만 가질 수 있는 코디" width="1100" height="654" loading="lazy"></button>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank plain">5위</span><span class="votes">7표</span></div>
+    <h3 class="name">오성탁</h3>
+    <p class="title">상상으로만 가질 수 있는 코디</p>
+    <p class="desc">지금까지 사본 적 없는 부티크 티켓으로만 구현 가능한 코디, 갠적으론 드라이 플라워 헤어가 가장 이쁘다고 생각</p>
+    
+  </div>
+</article><article class="entry other">
+  <button type="button" class="shot thumb" data-full="img/p07.webp" data-alt="라면먹구가~" aria-label="라면먹구가~ 크게 보기"><img class="blur" src="img/p07.webp" alt="" aria-hidden="true"><img class="main contain px" src="img/p07.webp" alt="라면먹구가~" width="394" height="547" loading="lazy"></button>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank plain">6위</span><span class="votes">5표</span></div>
+    <h3 class="name">김형규</h3>
+    <p class="title">라면먹구가~</p>
+    <p class="desc">라면집 장인 주방장님</p>
+    
+  </div>
+</article><article class="entry other">
+  <button type="button" class="shot thumb" data-full="img/p02.webp" data-alt="냥이를 품은 멍이" aria-label="냥이를 품은 멍이 크게 보기"><img class="main cover px" src="img/p02.webp" alt="냥이를 품은 멍이" width="180" height="180" loading="lazy"></button>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank plain">공동 7위</span><span class="votes">3표</span></div>
+    <h3 class="name">강채은</h3>
+    <p class="title">냥이를 품은 멍이</p>
+    <p class="desc">추운 겨울에도 포근한 냥이를 품으면 따뜻해요</p>
+    
+  </div>
+</article><article class="entry other">
+  <button type="button" class="shot thumb" data-full="img/p05.webp" data-alt="그 시절 금손어워즈 호영" aria-label="그 시절 금손어워즈 호영 크게 보기"><img class="blur" src="img/p05.webp" alt="" aria-hidden="true"><img class="main contain" src="img/p05.webp" alt="그 시절 금손어워즈 호영" width="549" height="340" loading="lazy"></button>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank plain">공동 7위</span><span class="votes">3표</span></div>
+    <h3 class="name">이경진</h3>
+    <p class="title">그 시절 금손어워즈 호영</p>
+    <p class="desc">두루마리 도력이 있던 그 시절</p>
+    <details class="items"><summary>착용 아이템 정보</summary><button type="button" class="itemshot" data-full="img/i_p05.webp" data-alt="이경진 착용 아이템 정보" aria-label="이경진 착용 아이템 정보 크게 보기"><img class="blur" src="img/i_p05.webp" alt="" aria-hidden="true"><img class="main contain px" src="img/i_p05.webp" alt="이경진 착용 아이템 정보" width="269" height="183" loading="lazy"></button></details>
+  </div>
+</article></div>
+    </div>
+  </div>
+</section><section class="cat cat-u" id="ugly">
+  <header class="cat-head">
+    <span class="type">자유 코디</span>
+    <h2><span class="cat-name">안이쁘덩</span> 부문</h2>
+    <p class="cat-meta">참가 3작품 · 총 48표 · 수상 3작품</p>
+  </header>
+  <div class="cat-grid">
+    <div class="panel chart-panel"><h3 class="panel-title">득표 현황</h3><ol class="bars" aria-label="안이쁘덩 부문 득표"><li class="bar-row gold">
+  <span class="bar-rank">1등</span>
+  <span class="bar-label"><b>변승훈</b><span>자 이제 누가 보스지?</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 100.0%"></span></span>
+  <span class="bar-num">25표 <small>52%</small></span>
+</li><li class="bar-row silver">
+  <span class="bar-rank">2등</span>
+  <span class="bar-label"><b>강민</b><span>초밥 팔아요~</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 72.0%"></span></span>
+  <span class="bar-num">18표 <small>38%</small></span>
+</li><li class="bar-row bronze">
+  <span class="bar-rank">3등</span>
+  <span class="bar-label"><b>손기욱</b><span>저승사자</span></span>
+  <span class="bar-track"><span class="bar-fill" style="width: 20.0%"></span></span>
+  <span class="bar-num">5표 <small>10%</small></span>
+</li></ol></div>
+    <div class="entries-col">
+      <h3 class="sub-title">수상작</h3>
+      <div class="entries"><article class="entry gold winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/u02.webp" data-alt="자 이제 누가 보스지?" aria-label="자 이제 누가 보스지? 크게 보기"><img class="blur" src="img/u02.webp" alt="" aria-hidden="true"><img class="main contain" src="img/u02.webp" alt="자 이제 누가 보스지?" width="836" height="553" loading="lazy"></button><span class="medal gold" aria-hidden="true"><b>1</b><i>1등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank gold"><b>1</b>1등</span><span class="votes">25표</span></div>
+    <h3 class="name">변승훈</h3>
+    <p class="title">자 이제 누가 보스지?</p>
+    <p class="desc">평소에 대적자가 너무 약해보여 제른 다르모어에 맞설만한 강한 이미지를 보여주기 위해 보스처럼 코디를 해보았습니다.</p>
+    
+  </div>
+</article><article class="entry silver winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/u01.webp" data-alt="초밥 팔아요~" aria-label="초밥 팔아요~ 크게 보기"><img class="main cover px" src="img/u01.webp" alt="초밥 팔아요~" width="367" height="337" loading="lazy"></button><span class="medal silver" aria-hidden="true"><b>2</b><i>2등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank silver"><b>2</b>2등</span><span class="votes">18표</span></div>
+    <h3 class="name">강민</h3>
+    <p class="title">초밥 팔아요~</p>
+    <p class="desc">회전초밥 의자와 바싹 튀김 코디의 만남.</p>
+    <details class="items"><summary>착용 아이템 정보</summary><ul class="itemlist"><li>바싹 튀김 모자</li><li>바싹 튀김 옷</li><li>마력이 깃든 안대</li><li>인형핑크</li><li>믹스 냉소적인 아잉 얼굴 (보라색 50 : 에메랄드 50)</li><li>회전초밥 의자</li></ul></details>
+  </div>
+</article><article class="entry bronze winner">
+  <div class="shot-wrap"><button type="button" class="shot" data-full="img/u03.webp" data-alt="저승사자" aria-label="저승사자 크게 보기"><img class="main cover px" src="img/u03.webp" alt="저승사자" width="133" height="112" loading="lazy"></button><span class="medal bronze" aria-hidden="true"><b>3</b><i>3등</i></span></div>
+  <div class="entry-body">
+    <div class="entry-top"><span class="rank bronze"><b>3</b>3등</span><span class="votes">5표</span></div>
+    <h3 class="name">손기욱</h3>
+    <p class="title">저승사자</p>
+    <p class="desc">렌 오리진 뒤에 있는 달 이미지과 잘 어울리는 컬프프(색조 333 채도 99 명도 -99) 밤비단 두루마기 한벌옷 코디를 해봤습니다. 저승사자 컨셉에 맞게 청야립 하나 써줬고, 스산 피부했습니다.</p>
+    
+  </div>
+</article></div>
+      
+    </div>
+  </div>
+</section>
+  <p class="foot">투표는 부문별로 진행됐고, 같은 표 수는 공동 순위로 표시했습니다. 코디 설명은 참가 신청서에 적힌 내용 그대로입니다.<br>모두 참여해 주셔서 고맙습니다.</p>
+</main>
+<dialog id="lb" aria-label="이미지 크게 보기"><form method="dialog"><button class="lb-close" aria-label="닫기">닫기</button></form><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'), im=document.getElementById('lb-img'), cap=document.getElementById('lb-cap');
+  document.querySelectorAll('[data-full]').forEach(function(b){
+    b.addEventListener('click',function(){ im.src=b.dataset.full; im.alt=b.dataset.alt; cap.textContent=b.dataset.alt;
+      im.classList.toggle('px', b.querySelector('.main').classList.contains('px'));
+      if(lb.showModal) lb.showModal(); });
+  });
+  lb.addEventListener('click',function(ev){ if(ev.target===lb) lb.close(); });
+})();
+</script>
+
+</body>
+</html>
